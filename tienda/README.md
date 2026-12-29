@@ -9,7 +9,7 @@ Los mismos pasos, con botones para añadirla de un toque, están en **[ivaruta.a
 Dirección de la tienda de Ivaruta, que es lo que hay que añadir en cualquiera de las dos:
 
 ```
-https://raw.githubusercontent.com/ivarrado/ivaruta/iphone/tienda/fuente.json
+https://raw.githubusercontent.com/ivarrado/ivaruta-descargas/iphone/tienda/fuente.json
 ```
 
 ## Con AltStore Classic en Windows
@@ -31,7 +31,7 @@ Sigue la [guía de SideStore](https://docs.sidestore.io) y, cuando lo tengas, a�
 
 - **Caduca a los 7 días.** Es un límite de Apple para las cuentas gratuitas. AltStore la renueva si el ordenador está encendido con AltServer y en la misma wifi que el iPhone. Si caduca, la app no se abre hasta que la renueves; no la borres, porque perderías las rutas que no hayas exportado.
 - Con una cuenta gratuita solo caben **3 apps** instaladas así, contando la propia tienda.
-- Es la **primera versión para iPhone** y se ha probado en un iPhone 16 Pro simulado. Si algo falla, [cuéntalo aquí](https://github.com/ivarrado/ivaruta/issues). En la montaña, no dependas solo del móvil.
+- Es la **primera versión para iPhone** y se ha probado en un iPhone 16 Pro simulado. Si algo falla, [cuéntalo aquí](https://github.com/ivarrado/ivaruta-descargas/issues). En la montaña, no dependas solo del móvil.
 
 ## Qué cambia respecto a Android
 
